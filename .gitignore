@@ -1,9 +1,15 @@
-*.pyc
-data/
+# 忽略大型数据和日志文件
+/data/
+/checkpoints/
+/wandb/
+
+# 忽略缓存和编译文件
 __pycache__/
-checkpoints/
+*.pyc
+
+# 忽略模型权重文件
 *.pth
-*.jpg
-venv/
-.idea/
-wandb/
+*.pt
+
+# 忽略日志文件
+*.log
